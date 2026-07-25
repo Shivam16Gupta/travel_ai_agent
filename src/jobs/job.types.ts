@@ -1,0 +1,1 @@
+export type JobType = 'NOTIFICATION' | 'PAYMENT_WEBHOOK' | 'INDEX_SYNC';
